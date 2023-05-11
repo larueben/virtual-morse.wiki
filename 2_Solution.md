@@ -11,12 +11,14 @@ The system has three main parts:
 ## 1. Switch Device
 The current switch interface device is akin to a harmonica with ten buttons on the face that activate microswitches within the device.  Josh uses his tongue to activate the different buttons.  The device is on a stand fixed to a desk.  
 
-Here is a picture:
+Here is a picture of the existing device:
 
 ![This is a picture of the original switch device](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Legacy%20Switch%20Device.png)
 
 
+A new 9-button layout is being developed with different shaped buttons and a slightly different layout. Here is a picture of the new layout:
 
+![This is a picture of the new 9-button layout](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/New%20switch%20layout9.jpg)
 
 
 Input to the system is via custom switch device operated by the user's tongue. Written text is input through Morse code (using separate dot and dash switches). Additional switches on the device allow for Shift, Save, Space, Backspace, and activating special "command" modes.

@@ -9,8 +9,12 @@ The system has three main parts:
 3. The program to convert the inputs and manage the text doc functions.
 
 ## 1. Switch Device
-The current switch interface device is akin to a harmonica with ten buttons on the face that activate microswitches within the device.  Josh uses his tongue to activate the different buttons.  The device is on a stand fixed to a desk.
+The current switch interface device is akin to a harmonica with ten buttons on the face that activate microswitches within the device.  Josh uses his tongue to activate the different buttons.  The device is on a stand fixed to a desk.  
+
+Here is a picture:
+
 ![This is a picture of the original switch device](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Legacy%20Switch%20Device.png)
+
 
 
 

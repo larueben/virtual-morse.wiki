@@ -24,7 +24,7 @@ A new 9-button layout is being developed with different shaped buttons and a sli
 
 The new layout eliminates a redundant switch and also moves the "Command Mode" buttons to the outside, where he can just lean into with his cheek instead of using his tongue.  Here is a sketch showing the function of each button between the old and new layouts:
 
-![Switch layouts sketch](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Device%20Layouts%20Sketch.pdf)
+![Switch layouts sketch](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Switch%20devices%20layout%20sketch.png)
 
 
 The interface between the switch device and the computer is an Arduino Uno.  Each switch is wired to a separate digital input pin on the Arduino.  The Arduino connects to the computer via USB.

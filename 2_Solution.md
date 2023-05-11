@@ -10,6 +10,7 @@ The system has three main parts:
 
 ## 1. Switch Device
 The current switch interface device is akin to a harmonica with ten buttons on the face that activate microswitches within the device.  Josh uses his tongue to activate the different buttons.  The device is on a stand fixed to a desk.  
+
 Input to the system is via custom switch device operated by the user's tongue. Written text is input through Morse code (using separate dot and dash switches). Additional switches on the device allow for Shift, Save, Space, Backspace, and activating special "command" modes.
 
 Here is a picture of the existing device:
@@ -21,7 +22,9 @@ A new 9-button layout is being developed with different shaped buttons and a sli
 
 ![This is a picture of the new 9-button layout](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/New%20switch%20layout9.jpg)
 
+The new layout eliminates a redundant switch and also moves the "Command Mode" buttons to the outside, where he can just lean into with his cheek instead of using his tongue.  Here is a sketch showing the function of each button between the old and new layouts:
 
+![Switch layouts sketch](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Device%20Layouts%20Sketch.pdf)
 
 
 The interface between the switch device and the computer is an Arduino Uno.  Each switch is wired to a separate digital input pin on the Arduino.  The Arduino connects to the computer via USB.

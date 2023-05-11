@@ -1,10 +1,10 @@
-Welcome to the virtual-morse wiki!
+Welcome to the [Virtual Morse](https://github.com/larueben/virtual-morse) wiki!
 
 ## Table of Contents
 
-* [Email](Email.md)
-* [Installation Instructions](Installation-Instructions.md)
-* [Printing](Printing.md)
-* [System Architecture](System-Architecture.md)
-* [System Description](System-Description.md)
+* [Backstory](Backstory.md)
+* [Solution](Solution.md)
+* [Program](Program.md)
 * [Unaddressed Notes and Questions](Unaddressed-Notes-and-Questions.md)
+* [Future Development](Future-Development.md)
+* [Misc](Misc.md)

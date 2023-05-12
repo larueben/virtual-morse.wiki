@@ -89,6 +89,8 @@ To make it easier to send email, an address book feature lets you save a nicknam
 2. Enter an email address. Same process as above, except the content is the address and the command letter is 'a'. That adds the address to the nickname in memory and the pair get added to the address book .csv file. Note: if the same nickname gets added to the address book in the future with a new address, the system uses the most recent entry when that nickname is called on.
 ### Create/Send email
 Command + e is used to send email. First the content of the email is written to the text doc. Then the recipient is written (but not "entered" to the page via SW-4.) The recipient info can either be an email address or it can be a previously stored nickname. Then Command, then SW-7 executes the send command.
+## Printing
+The content of the text doc can be printed using Command + SW-2 (SW-2 per the new layout, SW-1 for Josh's legacy switch. Either way the program sees the input as SW-2.)  The name of the printer is setup in the .env file (see README install instructions.) If the print command (Cmd + SW-2) fails, a list of the available printer names will be output to the console.
 ## Misc. Items
 * At program startup, it speaks “Virtual Morse” then the version number.
 * For testing/troubleshooting, the keyboard F keys are programmed as a parallel set of inputs to match the switches.

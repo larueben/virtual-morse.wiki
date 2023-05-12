@@ -67,3 +67,6 @@ SW-4 adds the current built word to the page.  If the word is completed and a ne
 If no current word is being built (no letters yet added to a word) then SW-8 performs a traditional backspace and the program speaks “Back Space.”  If there is a word in progress, SW-8 deletes the last letter entered and the program speaks “Delete.”
 ### Enter/Return
 There is no enter or return feature.  Note that one can use the normal keyboard and enter text in parallel with any activity from Morse input from the switch. Josh does not have a use for this himself but a caregiver or someone helping him edit might use that feature.
+### Readback
+The program can read aloud the entire document (by typing ttt) or just the last sentence by typing Command + l.
+## Email

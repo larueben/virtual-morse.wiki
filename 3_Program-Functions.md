@@ -89,7 +89,9 @@ Command + r is exactly the same as Read Email Header, above, except also reads t
 ### Reply to Email
 Command + y replies to a particular email. Same as above, the index # of the email to be replied to is entered, then the Command + y sequence. However, the content of the email reply needs to already be entered into the text doc. Once the reply command is executed, the contents of the text doc will be sent as a reply to the given email-but first they system asks for an "are-you-sure" confirmation (space for yes, backspace for no) to doublecheck you have the correct recipient for the message. This email reply function is a big improvement in Virtual Morse 2023. A further improvement would be to set the reply based on the last email read as opposed to needing the index # of that email.
 ### Address Book
-To make it easier to send email, an address book feature lets you save a nickname and an associated email address. The input of that info into the address book can be done through Virtual Morse, or by directly opening a .csv file (see additional instructions page.) The Virtual Morse input process is:
+To make it easier to send email, an address book feature lets you save a nickname and an associated email address. The input of that info into the address book can be done through Virtual Morse, or by directly opening a .csv file (see additional instructions page.) Note that the .csv file cannot be open when trying to use it through Virtual Morse.  
+
+The Virtual Morse input process is:
 1. Enter a nickname. The nickname 'word' is built by entering letters via Morse, but the word is not entered to the page (via SW-4). Then the letter n is built via Morse (but not yet entered via SW-7). Then Command, then SW-7. This stores the nickname to memory.
 2. Enter an email address. Same process as above, except the content is the address and the command letter is 'a'. That adds the address to the nickname in memory and the pair get added to the address book .csv file. Note: if the same nickname gets added to the address book in the future with a new address, the system uses the most recent entry when that nickname is called on.  
   

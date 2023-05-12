@@ -31,4 +31,19 @@ Virtual Morse monitors a COM port for status of the external switches. The Ardui
 - Switch 7 - Enter: adds current letter to the current word.
 - Switch 8 - Backspace: deletes current letter and last entered character.
 - Switch 9 - Command: moves to command state.  Pressed again moves to punctuation state. Pressed again moves back to typing state.
-- Switch 10 - Same as Switch 9. _This switch redundant and not used in the new layout._
+- Switch 10 - Same as Switch 9. _This switch is redundant and not used in the new layout._
+
+## Writing Text
+All text creation is through Morse Code inputs via the Dot and Dash switches.  Here is the text creation process (assuming the text doc window is open and cleared):
+1. Dot and Dash switches are pressed to create the Morse code string of an intended letter.  For example, Josh would “type” • • — for the letter ‘u’.  At this point, nothing is in the text doc- just a string of Dots and Dashes stored in memory. The console, however, does show the current letter being built up via dots and dashes.
+2. Once the Morse string for a given letter is complete, Switch 7 (SW-7) is pressed to “enter” the letter.  This triggers the program to look up the Dot/Dash string to see what letter or symbol it represents.  The matching English text letter or number or punctuation is then added, virtually, to the word being formed- but still not on the page and the program speaks the letter out loud.  If there is no match for the Morse string that was entered the program speaks “Try again” and clears the string to start over.
+3. After “entering” the letter, another Dot/Dash Morse sequence is typed for the next letter, with SW-7 adding it to the current word, and so on.  Once all the letters of a word are complete, the word is added to the page using the Space switch, SW-4.  At that time the text-to-speech feature automatically reads aloud the word being added.  
+
+So the process to enter “uaf” for example would be:
+1.	• • —
+2.	SW-7
+3.	• —
+4.	SW-7
+5.	• • — •
+6.	SW-7
+7.	SW-4

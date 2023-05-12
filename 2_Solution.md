@@ -79,12 +79,14 @@ The enclosure from Protostax worked out very well.  One enclosure specifically f
   * The serial communication needs to be set for 9600 baud.
 * You can verify how the switches are working with the Arduino by using the Arduino IDE.  Turn on the Serial Monitor.  When each switch is pressed, the corresponding number (0-9) should be printed to the serial monitor.  Note: you have to close the IDE so Virtual Morse can read the data from the Arduino.
 
-Arduino Power
-•	The Arduino has a port for an external power supply, but can also be powered by the USB connection- which is how Josh’s is powered.
-•	If the power is lost / USB unplugged the Arduino retains its program and settings.
+#### <ins>Arduino Power</ins>
+* The Arduino has a port for an external power supply, but can also be powered by the USB connection- which is how Josh’s is powered.
+* If the power is lost / USB unplugged the Arduino retains its program and settings.
 
 
 
 ## 3. Virtual Morse Software
 
 The program is written in C# and uses .NET framework.  The email integration is via MailKit.  The program provides a simple text doc window where the text generation occurs.  There is also always an active console window helpful for troubleshooting and testing, though the user does not interact with or need any of the console-displayed info to operate the system.
+
+See the Virtual Morse Program Wiki page for in-depth program info.

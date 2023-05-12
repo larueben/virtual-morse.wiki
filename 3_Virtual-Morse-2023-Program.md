@@ -21,4 +21,14 @@ The current content of the document can be saved, cleared, printed, or emailed. 
 Note: Josh's workflow does not produce a very lengthy text doc within Virtual Morse.  He takes the content he has worked on for the session and "saves" it by either printing or more commonly be emailing to himself.  Later he works with a caregiver/editor to string together the work sessions' content into a larger document- his poems and novels.
 
 ## Switch Inputs
-Virtual Morse monitors a COM port for status of the external switches. The Arduino conveys status of each switch by printing to serial (over USB) a corresponding number (#0-9 correlate to switches 1-10). 
+Virtual Morse monitors a COM port for status of the external switches. The Arduino conveys status of each switch by printing to serial (over USB) a corresponding number (#0-9 correlate to switches 1-10). Here are the switches and their functions:
+- Switch 1 - Command: moves to command state. Pressed again moves to punctuation state. Pressed again moves back to typing state.
+- Switch 2 - Shift: toggles capitalization.
+- Switch 3 - Save: Saves current text document.
+- Switch 4 - Space: either adds the current word or adds a space to the document.
+- Switch 5 - Dot: adds a dot to the current letter.
+- Switch 6 - Dash: adds a dash to the current letter.
+- Switch 7 - Enter: adds current letter to the current word.
+- Switch 8 - Backspace: deletes current letter and last entered character.
+- Switch 9 - Command: moves to command state.  Pressed again moves to punctuation state. Pressed again moves back to typing state.
+- Switch 10 - Same as Switch 9. _This switch redundant and not used in the new layout._

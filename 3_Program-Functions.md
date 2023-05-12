@@ -20,6 +20,8 @@ The current content of the document can be saved, cleared, printed, or emailed. 
 
 Note: Josh's workflow does not produce a very lengthy text doc within Virtual Morse.  He takes the content he has worked on for the session and "saves" it by either printing or more commonly be emailing to himself.  Later he works with a caregiver/editor to string together the work sessions' content into a larger document- his poems and novels.
 
+_**Important: The text document window has to be the active window while using Virtual Morse.**_
+
 ## Switch Inputs
 Virtual Morse monitors a COM port for status of the external switches. The Arduino conveys status of each switch by printing to serial (over USB) a corresponding number (#0-9 correlate to switches 1-10). Here are the switches and their functions:
 - Switch 1 - Command: moves to command state. Pressed again moves to punctuation state. Pressed again moves back to typing state.

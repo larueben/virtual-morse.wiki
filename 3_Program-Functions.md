@@ -93,8 +93,12 @@ Command + e is used to send email. First the content of the email is written to 
 The content of the text doc can be printed using Command + SW-2 (SW-2 per the new layout, SW-1 for Josh's legacy switch. Either way the program sees the input as SW-2.)  The name of the printer is setup in the .env file (see README install instructions.) If the print command (Cmd + SW-2) fails, a list of the available printer names will be output to the console.
 ## Console Window
 Whenever Virtual Morse 2023 runs, two windows open: One is the text doc window and the other is the console. The console displays the work in progress, such as Morse character concatenation, the current word being built, and status of commands being executed. The user does not rely on what is being displayed in the console but it is very helpful for testing/troubleshooting. The console is a great improvement in this version.  
-Here is a snapshot of the console display as the word "hello" is being added to the page:
-![console snapshot](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/console%20snapshot.png)
+Here is a snapshot of the console display as the word "hello" is being added to the page:  
+
+<img src="https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/console%20snapshot.png" width="300">
+The first block of the console records the last of the three Morse dashes being input to create the letter 'o' in hello. The letter 'o' hasn't yet been "entered" to the word via SW-7. 
+The second block is displayed after SW-7 was pressed to add 'o' to the end of 'hello'. Notice the 'current letter' field is reset.
+The third block shows after SW-4 was pressed to add the word 'hello' to the text doc. Notice the 'current word' field is reset.
 ## Misc. Items
 * At program startup, it speaks “Virtual Morse” then the version number.
 * For testing/troubleshooting, the keyboard F keys are programmed as a parallel set of inputs to match the switches.

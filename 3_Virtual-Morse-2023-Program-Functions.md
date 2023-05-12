@@ -88,4 +88,9 @@ To make it easier to send email, an address book feature lets you save a nicknam
 1. Enter a nickname. The nickname 'word' is built by entering letters via Morse, but the word is not entered to the page (via SW-4). Then the letter n is built via Morse (but not yet entered via SW-7). Then Command, then SW-7. This stores the nickname to memory.
 2. Enter an email address. Same process as above, except the content is the address and the command letter is 'a'. That adds the address to the nickname in memory and the pair get added to the address book .csv file. Note: if the same nickname gets added to the address book in the future with a new address, the system uses the most recent entry when that nickname is called on.
 ### Create/Send email
-Command + e is used to send email. First the content of the email is written to the text doc. Then the recipient is written (but not "entered" to the page via SW-4.) The recipient info can either be an email address or it can be a previously stored nickname. Then Command, then SW-7 executes the send command. 
+Command + e is used to send email. First the content of the email is written to the text doc. Then the recipient is written (but not "entered" to the page via SW-4.) The recipient info can either be an email address or it can be a previously stored nickname. Then Command, then SW-7 executes the send command.
+## Misc. Items
+* At program startup, it speaks “Virtual Morse” then the version number.
+* For testing/troubleshooting, the keyboard F keys are programmed as a parallel set of inputs to match the switches.
+* The program is meant to be always active, including automatically restarting if the machine is restarted. (See README installation instructions.)
+* If someone happens to type with the regular keyboard it adds text in parallel to the switch input device.  This is not a necessary feature, just how it currently works and potentially helpful for testing or editing by an assistant.

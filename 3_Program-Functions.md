@@ -15,7 +15,8 @@ The program provides the following main functions:
 7. Console window for testing/troubleshooting
 
 ## Text Document
-Virtual Morse operates in a simple text doc window. It is always working with the same text document file. Note: simple management of different files could be very beneficial but Josh does not desire that complexity. There is no “save-as”. The same document is opened each time. If it was saved with content, he can pick up where he left off and continue to add.  The cursor is always positioned at the end of the document.  
+Virtual Morse operates in a simple text doc window. It is always working with the same text document file. Note: simple management of different files could be very beneficial but Josh does not desire that complexity. There is no “save-as”. The same document is opened each time. If it was saved with content, he can pick up where he left off and continue to add.  The cursor is always positioned at the end of the document. 
+ 
 The current content of the document can be saved, cleared, printed, or emailed. The very first time the program is started, the text doc file will not exist (and the program will say "error reading file".) Once the page is saved the first time, the text doc is automatically created as "document.txt" in the C:\Users\user\Documents\Virtual Morse folder.  
 
 If the document is cleared, there is a second confirmation required (Space for yes, Backspace for no).  Also, if the doc is actually cleared, the content is actually saved as a separate file and put in a "dumping ground" folder for recovery if needed. The files are named with a timestamp syntax and are located in the folder C:\Users\user\Documents\Virtual Morse\ClearedDocuments.
@@ -91,6 +92,7 @@ Command + y replies to a particular email. Same as above, the index # of the ema
 To make it easier to send email, an address book feature lets you save a nickname and an associated email address. The input of that info into the address book can be done through Virtual Morse, or by directly opening a .csv file (see additional instructions page.) The Virtual Morse input process is:
 1. Enter a nickname. The nickname 'word' is built by entering letters via Morse, but the word is not entered to the page (via SW-4). Then the letter n is built via Morse (but not yet entered via SW-7). Then Command, then SW-7. This stores the nickname to memory.
 2. Enter an email address. Same process as above, except the content is the address and the command letter is 'a'. That adds the address to the nickname in memory and the pair get added to the address book .csv file. Note: if the same nickname gets added to the address book in the future with a new address, the system uses the most recent entry when that nickname is called on.  
+  
 Once the first address book entry is completed, the program automatically creates the AddressBook.csv file located in the C:\Users\user\Documents\Virtual Morse folder.
 ### Create/Send email
 Command + e is used to send email. First the content of the email is written to the text doc. Then the recipient is written (but not "entered" to the page via SW-4.) The recipient info can either be an email address or it can be a previously stored nickname. Then Command, then SW-7 executes the send command.

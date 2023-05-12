@@ -91,6 +91,10 @@ To make it easier to send email, an address book feature lets you save a nicknam
 Command + e is used to send email. First the content of the email is written to the text doc. Then the recipient is written (but not "entered" to the page via SW-4.) The recipient info can either be an email address or it can be a previously stored nickname. Then Command, then SW-7 executes the send command.
 ## Printing
 The content of the text doc can be printed using Command + SW-2 (SW-2 per the new layout, SW-1 for Josh's legacy switch. Either way the program sees the input as SW-2.)  The name of the printer is setup in the .env file (see README install instructions.) If the print command (Cmd + SW-2) fails, a list of the available printer names will be output to the console.
+## Console Window
+Whenever Virtual Morse 2023 runs, two windows open: One is the text doc window and the other is the console. The console displays the work in progress, such as Morse character concatenation, the current word being built, and status of commands being executed. The user does not rely on what is being displayed in the console but it is very helpful for testing/troubleshooting. The console is a great improvement in this version.  
+Here is a snapshot of the console display as the word "hello" is being added to the page:
+![console snapshot](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/console%20snapshot.png)
 ## Misc. Items
 * At program startup, it speaks “Virtual Morse” then the version number.
 * For testing/troubleshooting, the keyboard F keys are programmed as a parallel set of inputs to match the switches.

@@ -1,7 +1,7 @@
 ## Definitions 
 - Switch: The signal that the State machine uses. Button or key inputs are translated into Switches.
-- Button: Physical button on the Arduino.
-- Key: Function Keys F1 - F9.
+- Button: Physical individual button on the switch device.
+- Key: Function Keys F1 - F10.
 - Current Letter: A string that stores the dots and dashes currently entered.
 - Current Word: A string that holds the current translated Morse Code characters.
 - Current Document: A string that holds all of the words sent to the screen.
@@ -55,7 +55,7 @@ The command to be executed is determined by the character read by Enter Command.
 ### Punctuation State
 The punctuation state is used to quickly add punctuation to page, as their Morse equivalents take 6 - 8 dots or dashes to enter.
 - Switch 1 - Command: moves to typing state.
-- Switch 2 - Apostrophe: adds an apostrophe to the current word.
+- Switch 2 - Single Quote/Apostrophe: adds an apostrophe to the current word.
 - Switch 3 - Quotation Mark: adds a quotation mark to the current word.
 - Switch 4 - Exclamation Mark: adds an exclamation mark to the current word.
 - Switch 5 - Period: adds a period to the current word.

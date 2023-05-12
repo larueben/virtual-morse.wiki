@@ -41,9 +41,15 @@ Below is the pinout wiring for the legacy switch device connector followed by th
 
 ## 2. Switch to PC Interface - Arduino
 
-### Arduino Interface Overview
+#### <ins>Arduino Interface Overview</ins>
 
 The interface between the switch device and the computer is an Arduino Uno.  The Arduino's entire job is to convert individual switch closures on the external switch device into signals the Virtual Morse Software on the PC can recognize via USB connection.  Each switch is wired to a separate digital input pin on the Arduino.  The Arduino in turn prints to the serial port a number corresponding to each switch: 0-9 correlate to switches 1-10.
+
+For this project, besides the Arduino we needed a way to transition from a DB-25 cable connector and hopefully enclose everything neatly.  Below are two pictures of the solution:
+
+
+
+
 
 
 ## 3. Virtual Morse Software

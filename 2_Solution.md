@@ -16,8 +16,7 @@ Input to the system is via custom switch device operated by the user's tongue. W
 
 Here is a picture of the existing device:
 
-![This is a picture of the original switch device](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Legacy%20Switch%20Device.png)
-
+<img src="https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Legacy%20Switch%20Device.png" width="1200">
 
 A new 9-button layout is being developed with different shaped buttons and a slightly different layout. Here is a picture of the new layout:
 
@@ -67,7 +66,8 @@ The enclosure from Protostax worked out very well.  One enclosure specifically f
   * Internal to the Arduino chip, each input is anchored to +5V via resistors.  They have to be anchored or they will flutter erratically if long wires are connected (acting like antennae).  The inputs have floating potential otherwise.  Since they are tied to 5V, each input reads HIGH (or ON) when the switch is open or not pressed.  The Arduino programming inverts the logic for each switch.
 *The wiring diagram for a typical switch looks like this:
  
-![Arduino switch wiring](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Arduino%20typical%20switch%20wiring.png)
+<img src="https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Arduino%20typical%20switch%20wiring.png" width="300">
+
 
 
 

@@ -1,1 +1,1 @@
-a
+# Welcome to the [Virtual Morse](https://github.com/larueben/virtual-morse) Wiki!

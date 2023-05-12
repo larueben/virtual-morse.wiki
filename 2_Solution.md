@@ -29,7 +29,7 @@ Here is a sketch showing the function of each button between the old and new lay
 ![Switch layouts sketch](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Switch%20devices%20layout%20sketch.png)
 The existing switch uses a DB-25 cable connection to connect to the USB interface.  The original interface was a gamepad controller.  For Virtual Morse 2023 an Arduino is used to interface the switch to the PC via USB.  To facilitate testing the new system with the original switch device, the DB-25 cabling approach has been retained.
 
-The legacy pinout wiring to each of the 10 switches to the DB-25 connector is not straightforward at all.  The new pinout wiring scheme has Switch 1 (SW-1) wiring to pinouts 1,2; SW-2 to pinouts 3,4, etc.  In order to leave the existing switch as-is but still be able to use it for testing the new system, a converter cable was made to reconcile the wiring differences.  This is only needed for connecting the old switch device to the new system.  Once Josh is using the new switch the converter cable is not needed.
+The legacy pinout wiring to each of the 10 switches to the DB-25 connector is not straightforward at all.  The new pinout wiring scheme has Switch 1 (SW-1) wiring to pinouts 1,2; SW-2 to pinouts 3,4; etc.  In order to leave the existing switch as-is but still be able to use it for testing the new system, a converter cable was made to reconcile the wiring differences.  This is only needed for connecting the old switch device to the new system.  Once Josh is using the new switch the converter cable is not needed.
 
 Below is the pinout wiring for the legacy switch device connector followed by the pinout wiring for the converter cable:
 
@@ -61,7 +61,7 @@ The enclosure from Protostax worked out very well.  One enclosure specifically f
 
 * The Arduino takes the status of the switches in Josh’s device as inputs and reports their status to Virtual Morse via serial communication over the USB connection.  
 * The input terminals (or pins) are switched to ground by the physical switches in Josh’s device.
-  * Pins 2-11 are used for the 10 switches inputs.  Pins 0 and 1 are reserved for serial communication and not available for switch inputs.
+  * Pins 2-11 are used for the 10 switch inputs.  Pins 0 and 1 are reserved for serial communication and not available for switch inputs.
   * Internal to the Arduino chip, each input is anchored to +5V via resistors.  They have to be anchored or they will flutter erratically if long wires are connected (acting like antennae).  The inputs have floating potential otherwise.  Since they are tied to 5V, each input reads HIGH (or ON) when the switch is open or not pressed.  The Arduino programming inverts the logic for each switch.
 *The wiring diagram for a typical switch looks like this:
  

@@ -33,7 +33,8 @@ Virtual Morse monitors a COM port for status of the external switches. The Ardui
 - Switch 9 - Command: moves to command state.  Pressed again moves to punctuation state. Pressed again moves back to typing state.
 - Switch 10 - Same as Switch 9. _This switch is redundant and not used in the new layout._
 
-## Writing Text
+## Working with Text
+### Morse Code Input
 All text creation is through Morse Code inputs via the Dot and Dash switches.  Here is the text creation process (assuming the text doc window is open and cleared):
 1. Dot and Dash switches are pressed to create the Morse code string of an intended letter.  For example, Josh would “type” • • — for the letter ‘u’.  At this point, nothing is in the text doc- just a string of Dots and Dashes stored in memory. The console, however, does show the current letter being built up via dots and dashes.
 2. Once the Morse string for a given letter is complete, Switch 7 (SW-7) is pressed to “enter” the letter.  This triggers the program to look up the Dot/Dash string to see what letter or symbol it represents.  The matching English text letter or number or punctuation is then added, virtually, to the word being formed- but still not on the page and the program speaks the letter out loud.  If there is no match for the Morse string that was entered the program speaks “Try again” and clears the string to start over.
@@ -47,3 +48,6 @@ So the process to enter “uaf” for example would be:
 5.	• • — •
 6.	SW-7
 7.	SW-4
+
+The program holds a Morse code library for letters A-Z, 0-9, and common punctuation.  The @ symbol has a custom code of ..--
+### Punctuation

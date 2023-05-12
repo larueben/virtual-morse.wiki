@@ -47,8 +47,27 @@ The interface between the switch device and the computer is an Arduino Uno.  The
 
 For this project, besides the Arduino we needed a way to transition from a DB-25 cable connector and hopefully enclose everything neatly.  Below are two pictures of the solution:
 
+![Arduino assembly 1](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Arduino%20Assembly%201.jpg)
 
+![Arduino assembly 2](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Arduino%20Assembly%202.jpg)
 
+From left to right you see:  
+* DB-25 cable end
+* DB-25 breakout board from Winford Engineering.  Winford.com, p/n BRKSD25.
+* Prototyping breadboard- used to manage common connection for ground leads.  From Adafruit.com, p/n 4539.
+* Arduino Uno.
+
+The enclosure from Protostax worked out very well.  One enclosure specifically for Arduino footprints and one generic for breadboards, etc. stacked end-to-end.  Protostax.com.
+
+#### <ins>Arduino Interface Wiring</ins>
+
+* The Arduino takes the status of the switches in Josh’s device as inputs and reports their status to Virtual Morse via serial communication over the USB connection.  
+* The input terminals (or pins) are switched to ground by the physical switches in Josh’s device.
+  * Pins 2-11 are used for the 10 switches inputs.  Pins 0 and 1 are reserved for serial communication and not available for switch inputs.
+  * Internal to the Arduino chip, each input is anchored to +5V via resistors.  They have to be anchored or they will flutter erratically if long wires are connected (acting like antennae).  The inputs have floating potential otherwise.  Since they are tied to 5V, each input reads HIGH (or ON) when the switch is open or not pressed.  The Arduino programming inverts the logic for each switch.
+*The wiring diagram for a typical switch looks like this:
+ 
+![Arduino switch wiring](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Arduino%20typical%20switch%20wiring.png)
 
 
 

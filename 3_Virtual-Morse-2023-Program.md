@@ -52,10 +52,11 @@ So the process to enter “uaf” for example would be:
 The program holds a Morse code library for A-Z, 0-9, and punctuation: .,?/!';:-_()@.  Note that the @ symbol has a custom code of ..--
 ### Punctuation
 The above punctuation can be added via Morse code, but the code is lengthy.  A big improvement in Virtual Morse 2023 is Punctuation Mode.  If a Command switch (1,9, or 10) is pressed twice, the system enters Punctuation Mode.  From there, switches 2-8 can be pressed a single time for:
-SW-2 - Single Quote/apostrophe '
-SW-3 - Double Quote "
-SW-4 - Exclamation Mark: adds an exclamation mark to the current word.
-- Switch 5 - Period: adds a period to the current word.
-- Switch 6 - Comma: adds a comma to the current word.
-- Switch 7 - Question Mark: adds a question mark to the current word.
-- Switch 8 - Hyphen: adds  a hyphen to the current word.
+- SW-2 - Single Quote/apostrophe '
+- SW-3 - Double Quote "
+- SW-4 - Exclamation Mark !
+- SW 5 - Period .
+- SW 6 - Comma ,
+- SW 7 - Question Mark ?
+- SW 8 - Hyphen -
+### Capitalization

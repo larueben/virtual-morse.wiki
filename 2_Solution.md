@@ -88,4 +88,4 @@ The enclosure from Protostax worked out very well.  One enclosure specifically f
 
 The program is written in C# and uses .NET framework.  The email integration is via MailKit.  The program provides a simple text doc window where the text generation occurs.  There is also always an active console window helpful for troubleshooting and testing, though the user does not interact with or need any of the console-displayed info to operate the system.
 
-See the Virtual Morse 2023 Program Wiki page for in-depth program info.
+See the Virtual Morse 2023 Program Functions Wiki page for in-depth program info.

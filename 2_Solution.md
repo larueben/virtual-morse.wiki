@@ -1,3 +1,4 @@
+
 # Overview
 Virtual Morse is an assistive technology system for writing and communicating written text. It was custom built for a user with a particular combination of impairments following a brain injury. The user is legally blind, unable to speak clearly and without motor control or dexterity to operate keyboards or many other computer interfaces.  
 
@@ -6,7 +7,7 @@ The core of the program is to allow the user to write to a simple text document.
 The system has three main parts: 
 1. The switch device activated by the user.  
 2. An interface to convey the switch inputs to the computer.  
-3. The program to convert the inputs and manage the text doc functions.
+3. The Software to convert the inputs and manage the text doc functions.
 
 ## 1. Switch Device
 The current switch interface device is akin to a harmonica with ten buttons on the face that activate microswitches within the device.  Josh uses his tongue to activate the different buttons.  The device is on a stand fixed to a desk.  
@@ -38,6 +39,13 @@ Below is the pinout wiring for the legacy switch device connector followed by th
 
 ![converter cable pinout diagram](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Jack-to-Jed%20cable%20pinouts.png)
 
-The interface between the switch device and the computer is an Arduino Uno.  Each switch is wired to a separate digital input pin on the Arduino.  The Arduino connects to the computer via USB.
+## 2. Switch to PC Interface - Arduino
+
+### Arduino Interface Overview
+
+The interface between the switch device and the computer is an Arduino Uno.  The Arduino's entire job is to convert individual switch closures on the external switch device into signals the Virtual Morse Software on the PC can recognize via USB connection.  Each switch is wired to a separate digital input pin on the Arduino.  The Arduino in turn prints to the serial port a number corresponding to each switch: 0-9 correlate to switches 1-10.
+
+
+## 3. Virtual Morse Software
 
 The program is written in C# and uses .NET framework.  The email integration is via MailKit.  The program provides a simple text doc window where the text generation occurs.  There is also always an active console window helpful for troubleshooting and testing, though the user does not interact with or need any of the console-displayed info to operate the system.

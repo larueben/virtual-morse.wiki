@@ -49,5 +49,5 @@ So the process to enter “uaf” for example would be:
 6.	SW-7
 7.	SW-4
 
-The program holds a Morse code library for letters A-Z, 0-9, and common punctuation.  The @ symbol has a custom code of ..--
+The program holds a Morse code library for letters A-Z, 0-9, and common punctuation.  Note that the @ symbol has a custom code of ..--
 ### Punctuation

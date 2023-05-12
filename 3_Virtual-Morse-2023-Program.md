@@ -60,3 +60,8 @@ The above punctuation can be added via Morse code, but the code is lengthy.  A b
 - SW 7 - Question Mark ?
 - SW 8 - Hyphen -
 ### Capitalization
+Pressing Shift (SW-2) toggles on capitalization.  After a letter is entered or if Shift is pressed a second time it automatically resets.
+### Spacing
+SW-4 adds the current built word to the page.  If the word is completed and a new one has not yet been started, SW-4 adds a space and the programs speaks “space.”  So usually one is typing SW-4 twice when completing a word (once to add the word and once to add a space after the word.)  
+### Backspace/Delete
+If no current word is being built (no letters yet added to a word) then SW-8 performs a traditional backspace and the program speaks “Back Space.”  If there is a word in progress, SW-8 deletes the last letter entered and the program speaks “Delete.”

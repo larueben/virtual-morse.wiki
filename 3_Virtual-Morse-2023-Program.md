@@ -69,4 +69,23 @@ If no current word is being built (no letters yet added to a word) then SW-8 per
 There is no enter or return feature.  Note that one can use the normal keyboard and enter text in parallel with any activity from Morse input from the switch. Josh does not have a use for this himself but a caregiver or someone helping him edit might use that feature.
 ### Readback
 The program can read aloud the entire document (by typing ttt) or just the last sentence by typing Command + l.
+
+Note: The typing sequence for Command Mode using letters (such as Command + l) is as follows.  Type the Morse string for that letter, then presses the Command Mode switch, then presses the Letter Enter switch, SW-7.
+
 ## Email
+### Check Email
+Command + g connects to a gmail account and announces how many unread and total emails are in the inbox.  To navigate some of the other email functions, an index number of a particular email is needed.  The oldest email starts at #1, counting up through the newest email.
+### Delete Email
+Command + d deletes an email.  First the index number of the email is entered via Morse, then the letter d (but not entered via SW-7), then Command, then SW-7 to execute on the letter d.
+### Read Email Header
+Command + h reads the header info from a particular email. First the index number of the email is entered via Morse, then the letter h (but not entered via SW-7), then Command, then SW-7 to execute on the letter h. Hearing the header info identifies which email is associated with which index number and also quickly screens if an email is worth reading. At any point during the readback, pressing any switch will cancel the text-to-speech readback.
+### Read Email
+Command + r is exactly the same as Read Email Header, above, except also reads the contents of the email.
+### Reply to Email
+Command + y replies to a particular email. Same as above, the index # of the email to be replied to is entered, then the Command + y sequence. However, the content of the email reply needs to already be entered into the text doc. Once the reply command is executed, the contents of the text doc will be sent as a reply to the given email-but first they system asks for an "are-you-sure" confirmation (space for yes, backspace for no) to doublecheck you have the correct recipient for the message. This email reply function is a big improvement in Virtual Morse 2023. A further improvement would be to set the reply based on the last email read as opposed to needing the index # of that email.
+### Address Book
+To make it easier to send email, an address book feature lets you save a nickname and an associated email address. The input of that info into the address book can be done through Virtual Morse, or by directly opening a .csv file (see additional instructions page.) The Virtual Morse input process is:
+1. Enter a nickname. The nickname 'word' is built by entering letters via Morse, but the word is not entered to the page (via SW-4). Then the letter n is built via Morse (but not yet entered via SW-7). Then Command, then SW-7. This stores the nickname to memory.
+2. Enter an email address. Same process as above, except the content is the address and the command letter is 'a'. That adds the address to the nickname in memory and the pair get added to the address book .csv file. Note: if the same nickname gets added to the address book in the future with a new address, the system uses the most recent entry when that nickname is called on.
+### Create/Send email
+Command + e is used to send email. First the content of the email is written to the text doc. Then the recipient is written (but not "entered" to the page via SW-4.) The recipient info can either be an email address or it can be a previously stored nickname. Then Command, then SW-7 executes the send command. 

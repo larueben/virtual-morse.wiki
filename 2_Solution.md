@@ -68,6 +68,20 @@ The enclosure from Protostax worked out very well.  One enclosure specifically f
  
 <img src="https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Arduino%20typical%20switch%20wiring.png" width="300">
 
+#### <ins>Arduino Programming</ins>
+* The C++ style programming for the Arduino is uploaded/flashed to the Arduino and saved as a .ino file.  
+* There is not a way to “read” nor download the program or .ino file on an Arduino, just a way to reflash with a new program.
+* The goal of this Arduino program is simply to take switch inputs and report them over the USB connection to be used by the Virtual Morse program.  There are a lot of way to accomplish this, but the salient features required are:
+  * Inputs 2 through 11 used for switches 1-10, respectively.
+  * Input pins configured as INPUT_PULLUP (using internal resistors tied to 5V).
+  * When each switch is pressed, the Arduino “prints” to serial a number.  The numbers correspond to the order of the inputs in an array.  Switches 1 through 10 report the numbers 0 through 9, respectively.  (The info it prints is arbitrary- but Virtual Morse has been programmed to expect 0-9 to indicate the switches.)
+  * The Arduino needs to report the number corresponding to the switch once and only once per each time the switch is pressed.  This takes some conditioning in the programming- otherwise there is a tendency for it to print multiple times, erratically, per each switch press.
+  * The serial communication needs to be set for 9600 baud.
+* You can verify how the switches are working with the Arduino by using the Arduino IDE.  Turn on the Serial Monitor.  When each switch is pressed, the corresponding number (0-9) should be printed to the serial monitor.  Note: you have to close the IDE so Virtual Morse can read the data from the Arduino.
+
+Arduino Power
+•	The Arduino has a port for an external power supply, but can also be powered by the USB connection- which is how Josh’s is powered.
+•	If the power is lost / USB unplugged the Arduino retains its program and settings.
 
 
 

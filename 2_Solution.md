@@ -22,7 +22,9 @@ A new 9-button layout is being developed with different shaped buttons and a sli
 
 ![This is a picture of the new 9-button layout](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/New%20switch%20layout9.jpg)
 
-The new layout eliminates a redundant switch and also moves the "Command Mode" buttons to the outside, where he can just lean into with his cheek instead of using his tongue.  Here is a sketch showing the function of each button between the old and new layouts:
+Below is a sketch showing Josh’s existing switch layout with the new layout for Jed’s switch device.  For Virtual Morse 2023, the switches are identified in order left to right, and according to Jed’s layout.  Note SW-1 and SW-2 are reversed between Jed’s device and Josh’s existing device.  This has been accounted for in the conversion patch cable wiring.  When Josh presses his existing SW-1 (SHIFT), Virtual Morse 2023 sees it as SW-2, which is SHIFT in the new layout.  His existing SW-2 (COMMAND) is seen by Virtual Morse 2023 as SW-1, which is COMMAND in the new layout.
+
+Here is a sketch showing the function of each button between the old and new layouts:
 
 ![Switch layouts sketch](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Switch%20devices%20layout%20sketch.png)
 

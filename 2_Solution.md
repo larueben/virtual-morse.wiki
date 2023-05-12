@@ -27,7 +27,6 @@ Below is a sketch showing Josh’s existing switch layout with the new layout fo
 Here is a sketch showing the function of each button between the old and new layouts:
 
 ![Switch layouts sketch](https://github.com/larueben/virtual-morse/blob/main/docs/pictures%20and%20sketches/Switch%20devices%20layout%20sketch.png)
-
 The existing switch uses a DB-25 cable connection to connect to the USB interface.  The original interface was a gamepad controller.  For Virtual Morse 2023 an Arduino is used to interface the switch to the PC via USB.  To facilitate testing the new system with the original switch device, the DB-25 cabling approach has been retained.
 
 The legacy pinout wiring to each of the 10 switches to the DB-25 connector is not straightforward at all.  The new pinout wiring scheme has Switch 1 (SW-1) wiring to pinouts 1,2; SW-2 to pinouts 3,4, etc.  In order to leave the existing switch as-is but still be able to use it for testing the new system, a converter cable was made to reconcile the wiring differences.  This is only needed for connecting the old switch device to the new system.  Once Josh is using the new switch the converter cable is not needed.
@@ -80,7 +79,7 @@ The enclosure from Protostax worked out very well.  One enclosure specifically f
 * You can verify how the switches are working with the Arduino by using the Arduino IDE.  Turn on the Serial Monitor.  When each switch is pressed, the corresponding number (0-9) should be printed to the serial monitor.  Note: you have to close the IDE so Virtual Morse can read the data from the Arduino.
 
 #### <ins>Arduino Power</ins>
-* The Arduino has a port for an external power supply, but can also be powered by the USB connection- which is how Josh’s is powered.
+* The Arduino has a port for an external power supply but can also be powered by the USB connection- which is how Josh’s is powered.
 * If the power is lost / USB unplugged the Arduino retains its program and settings.
 
 

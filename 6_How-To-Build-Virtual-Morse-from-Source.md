@@ -13,6 +13,7 @@
 * Complete the above steps.
 * Copy the Arduino folder from C:\Users\user\Source\Repos\virtual-morse\src (or the most recent Arduino .ino file) to the Release folder.
 * Copy the Wiki-backup folder from C:\Users\user\Source\Repos\virtual-morse\docs and add to the release folder.
+* Add a copy of the README to the folder.
 * Make a copy of the Release folder, rename to Virtual Morse (and the latest version number) and create a .zip file.
 * In the Github repository, go to releases, draft new release.
 * Add a new tag or use one with the correct version #, like 2023.0.0.

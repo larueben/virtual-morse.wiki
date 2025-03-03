@@ -29,7 +29,7 @@ This page lists certain notes and questions for the client that were unable to b
 # Future Development Ideas
 
 * Email Reply: build an option to reply directly to the last email read, as opposed to having to identify the reply target with its email index number.
-* Address Book: build and option for saving email address from last email read direct to the address book without having to enter it in manually.
+* Address Book: build an option for saving email address from last email read direct to the address book without having to enter it in manually.
 * On program startup, have the text window and the console window automatically arranged so they do not overlap.
 * Speech Synthesizer speed: there is a setting in the source code to adjust the speed of the text-to-speech synthesizer from -10 to +10. Add a variable for this that can be set/adjusted in the .env file instead of the source code.
 * COM Port: the COM port expected to be connected to the Arduino is hard-coded as COM4. Add a variable to the .env file to designate the COM port.

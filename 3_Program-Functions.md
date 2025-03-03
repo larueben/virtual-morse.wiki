@@ -2,7 +2,7 @@
 The program provides the following main functions:
 
 1. A text document window for all writing activities.  
-2. Interpretation of physical switch inputs (through an interposing gamepad controller) into morse code symbols or special text or email functions.
+2. Interpretation of physical switch inputs (through an interposing device: the original program used a gamepad controller while this current version uses an Arduino) into morse code symbols or special text or email functions.
 3. Conversion of morse code into English text.
 4. Text-to-speech of letter, word, sentence, or entire document.
 5. Email:
